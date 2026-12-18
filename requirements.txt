@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic>=2
+python-dotenv
+langgraph
+langchain-core
+langchain-openai
+chromadb
+rank-bm25
+streamlit
+requests
